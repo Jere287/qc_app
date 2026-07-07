@@ -1,0 +1,11 @@
+# Artefactos de Python (generados al ejecutar; nunca se versionan)
+__pycache__/
+*.pyc
+
+# Base de datos local con los lotes reales (datos, no código).
+# Respáldala aparte; no debe subirse al repositorio.
+qc_datos.db
+
+# Salidas generadas por la app
+Reportes_QC/
+*.tmp
